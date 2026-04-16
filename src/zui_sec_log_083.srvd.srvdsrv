@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Audit Log'
+define service ZUI_SEC_LOG_083 {
+  expose ZC_SEC_LOG_083 as SecurityMonitor;
+}
